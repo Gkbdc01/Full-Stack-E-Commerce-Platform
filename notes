@@ -1,0 +1,47 @@
+schema is a blue print of a model
+model is js class
+schema accepts objects and objects are the key value pair
+
+structure ---> 1.views(templates)  2.public(static files)  3.Models(schema collecctions)
+
+Model representation --> all file names should be started with the capital letters.
+
+Schema ---> Models ---> DB ----> Mongoose 
+it means require mongoose for Schema
+
+whenever creating a project add some dummy data to it
+
+create Seed.js to add initialise data to DB
+Seed.js --> array ---> insertMany(data)
+run seed functon only once
+
+
+insertmany and some other function mongoDB return a promise means either they will be completed or might not complete
+so to save from this situattion add make the function async and add await to the function(it means synchronize the process)
+
+
+get/post ---> routes ---> models ---> express --->need to reuire express
+
+
+an application has only one instance and here it is app and the instanc can not export
+
+
+to use app.get make sure to create a router
+
+
+use restful architecture for routing
+
+ejs is a templating language,view engine uses the default engine of express
+view engine is used to run all ejs extension files
+
+
+Populate --> using data of one collection from another collection
+
+
+pre and post are the Schema methods
+these are used before models
+
+
+---------------------------------------------------------------------------------------------------------
+
+validations --> 1.client side validation        2. Server side validation
